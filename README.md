@@ -4,9 +4,26 @@ Kumpulan praktikum dan tugas mata kuliah Jaringan Syaraf Tiruan dan Pembelajaran
 
 ## Daftar Materi
 - [Fungsi Aktivasi](fungsi-aktivasi/): dot product, net input, dan fungsi aktivasi (Step, Sigmoid, ReLU)
-- [Single Layer Perceptron](single-layer-perceptron/): class Perceptron dari nol dan uji gerbang logika AND, OR, XOR
+- [Single Layer Perceptron](single-layer-perceptron/): class Perceptron dari nol, decision boundary, dan uji gerbang logika AND, OR, XOR
+
+## Struktur Repo
+
+```
+jaringan-syaraf-tiruan/
+├── README.md
+├── requirements.txt
+├── fungsi-aktivasi/
+│   ├── README.md
+│   ├── praktikum_jst1.py
+│   └── tugas_mandiri_1.ipynb
+└── single-layer-perceptron/
+    ├── README.md
+    ├── tugas_praktikum_2.py
+    └── tugas_mandiri_2.ipynb
+```
 
 ## Cara Menjalankan
+
 Pasang library yang dibutuhkan:
 
 ```bash
@@ -19,8 +36,10 @@ Lalu jalankan file Python di folder materi yang diinginkan, misalnya:
 python single-layer-perceptron/tugas_praktikum_2.py
 ```
 
-File notebook (`.ipynb`) bisa dibuka lewat VS Code (dengan ekstensi Jupyter) atau Google Colab.
+File notebook (`.ipynb`) bisa dibuka lewat VS Code (dengan ekstensi Jupyter) atau Google Colab, lalu jalankan semua sel.
 
 ## Teknologi
 - Python
 - NumPy
+- Matplotlib
+- Jupyter Notebook
