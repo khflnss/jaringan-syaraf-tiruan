@@ -6,6 +6,7 @@ Kumpulan praktikum dan tugas mata kuliah Jaringan Syaraf Tiruan dan Pembelajaran
 - [Fungsi Aktivasi](fungsi-aktivasi/): dot product, net input, dan fungsi aktivasi (Step, Sigmoid, ReLU)
 - [Single Layer Perceptron](single-layer-perceptron/): class Perceptron dari nol, decision boundary, dan uji gerbang logika AND, OR, XOR
 - [Multi Layer Perceptron](multi-layer-perceptron/): MLP dua layer dari nol, forward propagation, XOR, dan collapse of linear layers
+- [Fungsi Kerugian dan Optimasi](fungsi-kerugian-optimasi/): loss MSE, MAE, BCE, Gradient Descent, dan regresi linear dari nol
 
 ## Struktur Repo
 
@@ -21,10 +22,14 @@ jaringan-syaraf-tiruan/
 │   ├── README.md
 │   ├── tugas_praktikum_2.py
 │   └── tugas_mandiri_2.ipynb
-└── multi-layer-perceptron/
+├── multi-layer-perceptron/
+│   ├── README.md
+│   ├── tugas_praktikum_3.ipynb
+│   └── tugas_mandiri_3.ipynb
+└── fungsi-kerugian-optimasi/
     ├── README.md
-    ├── tugas_praktikum_3.ipynb
-    └── tugas_mandiri_3.ipynb
+    ├── tugas_praktikum_4.ipynb
+    └── tugas_mandiri_4.ipynb
 ```
 
 ## Cara Menjalankan
