@@ -7,6 +7,7 @@ Kumpulan praktikum dan tugas mata kuliah Jaringan Syaraf Tiruan dan Pembelajaran
 - [Single Layer Perceptron](single-layer-perceptron/): class Perceptron dari nol, decision boundary, dan uji gerbang logika AND, OR, XOR
 - [Multi Layer Perceptron](multi-layer-perceptron/): MLP dua layer dari nol, forward propagation, XOR, dan collapse of linear layers
 - [Fungsi Kerugian dan Optimasi](fungsi-kerugian-optimasi/): loss MSE, MAE, BCE, Gradient Descent, dan regresi linear dari nol
+- [Backpropagation](backpropagation/): forward dan backward pass neuron tunggal dengan aturan rantai
 
 ## Struktur Repo
 
@@ -26,10 +27,13 @@ jaringan-syaraf-tiruan/
 │   ├── README.md
 │   ├── tugas_praktikum_3.ipynb
 │   └── tugas_mandiri_3.ipynb
-└── fungsi-kerugian-optimasi/
+├── fungsi-kerugian-optimasi/
+│   ├── README.md
+│   ├── tugas_praktikum_4.ipynb
+│   └── tugas_mandiri_4.ipynb
+└── backpropagation/
     ├── README.md
-    ├── tugas_praktikum_4.ipynb
-    └── tugas_mandiri_4.ipynb
+    └── tugas_praktikum_5.ipynb
 ```
 
 ## Cara Menjalankan
